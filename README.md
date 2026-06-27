@@ -1,4 +1,4 @@
-# second_app
+# Quiz-App  Test your Brain
 
 A new Flutter project.
 
